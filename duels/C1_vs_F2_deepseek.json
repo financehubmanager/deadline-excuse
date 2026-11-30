@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B offers a plausible human excuse (Wi-Fi died); A is a surreal gag rather than a credible deadline reason."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's elevator/copy bonding is more surprising; B's Wi-Fi excuse is familiar."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B has concrete human details (Wi-Fi, paper, candlelight); A's details are more absurd than human."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B sounds like a real person exaggerating; A reads as a constructed setup-and-punchline gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's wording is fresher; B's core Wi-Fi excuse is common despite the peasant line."
+    }
+   ],
+   "reason": "B wins the most important criterion by giving a recognizable human excuse, and its concrete details outweigh A's stronger humor and freshness.",
+   "tokens": 5567
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both lines give a human excuse for missing the deadline."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's elevator-and-copy twist is more surprising and laugh-out-loud than A's familiar Wi-Fi/peasant gag."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B has more concrete human details: elevator, only copy, and exact times."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B sounds more like a real person telling a ridiculous story; A reads as a constructed written gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B's premise and 'We bonded' phrasing are fresher than the common Wi-Fi excuse."
+    }
+   ],
+   "reason": "B wins on criterion 2: the elevator/copy twist is a genuine surprise, while A's Wi-Fi/candlelight peasant joke is a more familiar gag.",
+   "tokens": 3044
+  }
+ ],
+ "avg_margin": 0.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 8611
+}
