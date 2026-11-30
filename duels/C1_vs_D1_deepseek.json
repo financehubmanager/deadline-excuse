@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both entries give a human excuse for missing the deadline."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a stronger surprise punchline with the self-email and cat photo."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B includes more concrete human details like the client, cat, and exact email time."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B sounds more like a real person recounting a chaotic mistake."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's elevator-bonding-with-a-copy idea is fresher than the familiar wrong-attachment gag."
+    }
+   ],
+   "reason": "B wins on the key humor criterion with a sharper surprise and more concrete details, while A is fresher but less laugh-out-loud.",
+   "tokens": 4508
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both offer a human excuse for the missed delivery."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "The cat-photo mis-send is more surprising and genuinely funny than the familiar elevator excuse."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both include concrete details rather than a vague apology."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A sounds more like a real spoken confession; B feels more like a setup-and-punchline gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's wrong-recipient cat photo is fresher than the well-worn stuck-in-elevator reason."
+    }
+   ],
+   "reason": "A wins on humor and freshness: the accidental cat photo is a surprising, human mistake, while B's elevator excuse is more familiar. Both satisfy the human-reason requirement, so criterion 2 decides.",
+   "tokens": 2790
+  }
+ ],
+ "avg_margin": -2.5,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 7298
+}
