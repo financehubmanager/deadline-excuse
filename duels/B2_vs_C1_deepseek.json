@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B gives a concrete human excuse (stuck in elevator); A is a meta-joke about rehearsing an excuse rather than an actual reason."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's elevator-bonding twist is more surprising than A's familiar procrastination setup."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B has more concrete details: elevator, only copy, exact times."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B sounds more like a spoken excuse; A is visibly constructed as a written gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B's wording is fresher than A's shower-rehearsal excuse trope."
+    }
+   ],
+   "reason": "B wins because it actually offers a human excuse for the missed deadline, while A is a meta-joke about rehearsing an excuse. B also adds more concrete, surprising details.",
+   "tokens": 4891
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a concrete human excuse (stuck in an elevator), while B only describes rehearsing an excuse and not starting."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's elevator-bonding twist is more surprising than B's familiar shower-rehearsal procrastination joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both include concrete details: elevator/times/only copy versus shower/47 times/take 48/report."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A sounds more like a spoken excuse, while B is visibly a constructed meta-gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's wording is fresher; B relies on the well-worn shower-rehearsal excuse trope."
+    }
+   ],
+   "reason": "A wins because it actually offers a human reason for missing the deadline, while B is a meta-joke about rehearsing an excuse rather than a reason. A is also fresher and more surprising.",
+   "tokens": 3226
+  }
+ ],
+ "avg_margin": -3.5,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 8117
+}
