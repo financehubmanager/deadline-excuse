@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B gives a concrete human error for the missed deadline; A is a meta-joke about rehearsing an excuse rather than an actual reason."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's cat-photo twist is more surprising and laugh-out-loud than A's familiar shower-excuse setup."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B includes specific human details like 11:59, self-emailing twice, the client, and the cat photo; A's details are more generic gag scaffolding."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B reads like a real panicked confession, while A feels like a written setup with a punchline."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B's wrong-recipient cat photo is fresher than the well-worn shower-rehearsal excuse."
+    }
+   ],
+   "reason": "B wins first on criterion 1 because it offers an actual human-error reason for missing the deadline, while A is a meta-excuse joke. B is also funnier, more concrete, more natural-sounding, and fresher.",
+   "tokens": 1813
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a concrete human error as the reason, while B is a meta-joke and not a reason for missing the deadline."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "The cat-photo twist is more surprising and genuinely funny than the familiar shower-excuse gag."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use concrete details, though A's client/cat/email mishap is especially vivid."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A sounds like a real spoken anecdote; B sounds like a constructed written gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "The accidental cat-photo email is fresher than the overused rehearsed-excuse idea."
+    }
+   ],
+   "reason": "A wins because it actually offers a human reason for the missed deadline\u2014a mistaken email with a cat photo\u2014while B is a joke about rehearsing an excuse rather than a reason.",
+   "tokens": 2308
+  }
+ ],
+ "avg_margin": -4.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 4121
+}
