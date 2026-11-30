@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both read as human excuses for a missed deadline."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's self-email and cat-photo twist is more surprising and funnier than A's familiar dog-ate-homework escalation."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both use concrete details rather than vague apologies."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B sounds more like a real conversational anecdote, while A feels like a written list gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B's phrasing is fresher than A's well-worn dog-ate-it premise."
+    }
+   ],
+   "reason": "B wins on humor and freshness: the accidental self-email and cat photo are a more surprising, natural-feeling twist than A's familiar dog-ate-the-homework joke.",
+   "tokens": 3114
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 4,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a human error (mis-sent email/cat photo), while B relies on a dog as the cause."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's cat-photo twist is more surprising and genuinely funny than the familiar dog-ate-it escalation."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both entries use concrete details rather than vague apologies."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A sounds more like a real person recounting a mistake; B reads like a constructed gag."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's mis-sent cat photo is fresher than the well-worn dog-ate-homework premise."
+    }
+   ],
+   "reason": "A wins on the top criterion because it offers a human-error excuse, whereas B's core excuse is non-human. A is also fresher and more naturally spoken.",
+   "tokens": 1832
+  }
+ ],
+ "avg_margin": -3.5,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 4946
+}
