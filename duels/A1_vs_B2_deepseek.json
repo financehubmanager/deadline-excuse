@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A gives a direct human excuse (dog ate the backup/charger), while B is a meta-joke about rehearsing an excuse rather than a reason for missing the deadline."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's shower-rehearsal and take-48 twist is fresher and more surprising than A's familiar dog-ate-it premise."
+    },
+    {
+     "criterion": 3,
+     "winner": "tie",
+     "note": "Both entries use concrete details; neither is a vague apology."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B's self-deprecating, conversational tone sounds more like a real spoken confession than A's polished setup."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B's rehearsal/take framing is fresher than A's well-worn dog-ate-it excuse."
+    }
+   ],
+   "reason": "A wins on criterion 1: it actually provides a human excuse for missing the deadline, whereas B is a meta-joke about rehearsing an excuse. B is fresher and more spoken, but that does not outweigh the core requirement.",
+   "tokens": 9704
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B gives a clear human excuse for missing the deadline, while A is more of a meta-joke about preparing an excuse."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's escalating dog excuse is more surprising and laugh-out-loud funny than A's shower-rehearsal joke."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B has vivid concrete details like the dog, backup, charger, and 3 a.m. retyping."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A sounds more like a real person's self-deprecating spoken confession."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's shower-rehearsal/take-48 framing is fresher than the familiar dog-ate-homework premise."
+    }
+   ],
+   "reason": "B wins because it actually functions as a human deadline excuse and is funnier with concrete escalation; A is fresher in voice but less clearly an excuse.",
+   "tokens": 4811
+  }
+ ],
+ "avg_margin": 2.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 14515
+}
