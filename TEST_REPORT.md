@@ -54,3 +54,9 @@ Lihat audit di atas (artefak kebingungan label). Klasemen bertahan, margin tidak
 
 ## Kesimpulan
 Baris D1 **layak submit** dari sisi isi, determinisme, dan gate — satu-satunya penghalang adalah README (SEDANG). Setelah parent memperbaiki README dengan 3 badge live, entry bisa lanjut ke sim-judge → push → bundle → submit sebelum R1 cutoff 1 Des 04:40 WIB.
+
+## Verifikasi revisi v2 — V9a (koordinator, 1 Des 2026 ~15:05 WIB)
+
+- Baris V9a (115 karakter / 115 byte, ≤120 ✓): "I wrote it on the plane, landed proud, and discovered I'd typed the whole thing on my seatmate's phone. He read it."
+- Determinisme: salinan main.py ke /tmp dengan TEXT=V9a, 2× run → output byte-identik, sha256 `f9c57df1f676a6b67a2f447cc6a033448e2f1394db69cf6861eebdc666a31be1`, 115 byte, mode 0644. main.py repo (TEXT=V9a) 2× run → sha256 SAMA persis.
+- Tester independen (V9): LAYAK SUBMIT sebagai penantang; V9a memperbaiki V9 (beat kedua "He read it.") dan menang head-to-head 2–0 (+2,5, k2) di duel fixer. Cacat SEDANG tester (k1 implisit) masih belum sepenuhnya diperbaiki V9a — dicatat jujur di REVISION_REPORT.md.
