@@ -11,8 +11,8 @@ on every run.
 import os
 
 TEXT = (
-    "I emailed it at 11:59. To myself. Twice. The client got a photo "
-    "of my cat instead, and honestly, he looks great."
+    "I wrote it on the plane, landed proud, and discovered I'd typed "
+    "the whole thing on my seatmate's phone. He read it."
 )
 
 
